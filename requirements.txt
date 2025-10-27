@@ -1,0 +1,30 @@
+# PDF Extractor and Remediator - Complete Requirements
+# Python 3.7+ required
+# Install all: pip install -r requirements.txt
+
+# Core PDF manipulation (required)
+pikepdf>=8.0.0
+
+# Enhanced text and image extraction (recommended)
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+Pillow>=10.0.0
+
+# RTF conversion support (optional - for Python-based conversion)
+# Note: pandoc or LibreOffice are preferred for RTF conversion
+pypandoc>=1.11        # Python wrapper for pandoc (requires pandoc installed)
+reportlab>=4.0.0      # For RTF to PDF conversion
+
+# OCR support (optional)
+pytesseract>=0.3.10   # Requires Tesseract-OCR installed on system
+
+# AI alt-text generation (optional)
+anthropic>=0.18.0     # For Claude AI
+openai>=1.12.0        # For GPT-4 Vision
+
+# Development and testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.7.0

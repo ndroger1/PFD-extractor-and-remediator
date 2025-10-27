@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# PDF and document files (for testing)
+*.pdf
+*.rtf
+*.docx
+*.doc
+!examples/*.pdf
+!examples/*.rtf
+
+# Output and temporary files
+*_accessible.pdf
+*_remediated.pdf
+*_extracted.*
+*_workflow/
+extraction_data.json
+*_accessibility_report.txt
+
+# Logs
+*.log
+
+# API keys and secrets
+.env
+.env.local
+*.key
+*_api_key.txt
+
+# OS specific
+Thumbs.db
